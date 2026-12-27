@@ -22,5 +22,5 @@ A Flask and scikit-learn web application that uses Random Forest models to recom
    ```bash
    python app.py
    ''''
-
+#Sample Output
    <img width="578" height="128" alt="image" src="https://github.com/user-attachments/assets/18e75234-33f5-484b-9f95-b73e584f2a6d" />
