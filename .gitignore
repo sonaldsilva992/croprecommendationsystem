@@ -1,0 +1,11 @@
+@'
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+Dataset/*.csv
+Graphs/*.png
+Model/*.pkl
+User/outt.png
+'@ | Out-File -FilePath .gitignore -Encoding utf8
